@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 230" width="1280" height="230" role="img" aria-labelledby="t d">
+<title id="t">Como funciona um projeto</title>
+<desc id="d">Quatro etapas em sequência: 1 Descoberta, 2 Estratégia, 3 Desenvolvimento, 4 Lançamento.</desc>
+<style>
+  text{font-family:Archivo,"Segoe UI","Helvetica Neue",Arial,sans-serif}
+  .num{fill:#929292;font-size:20px;font-weight:600}
+  .lbl{fill:#f2f2f2;font-size:30px;font-weight:700;letter-spacing:-.3px}
+  .sub{fill:#929292;font-size:21px}
+  .fill{transform-box:fill-box;transform-origin:0 50%;animation:grow 8s cubic-bezier(.65,0,.35,1) infinite}
+  @keyframes grow{0%{transform:scaleX(0)}70%,92%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1280" height="230" fill="#050505"/>
+<rect x="160" y="95" width="960" height="2" fill="#929292" fill-opacity=".35"/>
+<rect class="fill" x="160" y="94.5" width="960" height="3" fill="#ff5a1f"/>
+
+<style>.n0{animation:lit0 8s linear infinite}@keyframes lit0{0%,0%{fill:#050505;stroke:#929292}1%,92%{fill:#ff5a1f;stroke:#ff5a1f}100%{fill:#050505;stroke:#929292}}</style>
+<circle class="n0" cx="160" cy="96" r="11" stroke-width="2" fill="#050505" stroke="#929292"/>
+<text x="160" y="64" text-anchor="middle" class="num">1</text>
+<text x="160" y="144" text-anchor="middle" class="lbl">Descoberta</text>
+<text x="160" y="170" text-anchor="middle" class="sub">entender o negócio</text>
+<style>.n1{animation:lit1 8s linear infinite}@keyframes lit1{0%,23.2%{fill:#050505;stroke:#929292}24.3%,92%{fill:#ff5a1f;stroke:#ff5a1f}100%{fill:#050505;stroke:#929292}}</style>
+<circle class="n1" cx="480" cy="96" r="11" stroke-width="2" fill="#050505" stroke="#929292"/>
+<text x="480" y="64" text-anchor="middle" class="num">2</text>
+<text x="480" y="144" text-anchor="middle" class="lbl">Estratégia</text>
+<text x="480" y="170" text-anchor="middle" class="sub">direção e estrutura</text>
+<style>.n2{animation:lit2 8s linear infinite}@keyframes lit2{0%,46.6%{fill:#050505;stroke:#929292}47.7%,92%{fill:#ff5a1f;stroke:#ff5a1f}100%{fill:#050505;stroke:#929292}}</style>
+<circle class="n2" cx="800" cy="96" r="11" stroke-width="2" fill="#050505" stroke="#929292"/>
+<text x="800" y="64" text-anchor="middle" class="num">3</text>
+<text x="800" y="144" text-anchor="middle" class="lbl">Desenvolvimento</text>
+<text x="800" y="170" text-anchor="middle" class="sub">construir e testar</text>
+<style>.n3{animation:lit3 8s linear infinite}@keyframes lit3{0%,69.9%{fill:#050505;stroke:#929292}71%,92%{fill:#ff5a1f;stroke:#ff5a1f}100%{fill:#050505;stroke:#929292}}</style>
+<circle class="n3" cx="1120" cy="96" r="11" stroke-width="2" fill="#050505" stroke="#929292"/>
+<text x="1120" y="64" text-anchor="middle" class="num">4</text>
+<text x="1120" y="144" text-anchor="middle" class="lbl">Lançamento</text>
+<text x="1120" y="170" text-anchor="middle" class="sub">entregar e crescer</text>
+</svg>
