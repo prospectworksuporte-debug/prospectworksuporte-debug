@@ -29,14 +29,14 @@ Do site aos anúncios, o método é o mesmo: entender o negócio antes de desenh
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio."><img src="https://prospectwork.com.br/services/sites.webp" alt="Notebook com um site aberto" width="100%"></a>
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio."><img src="assets/servicos/sites.jpg" alt="Notebook com um site aberto" width="100%"></a>
 <h3>Sites</h3>
 <p>Presença digital que passa credibilidade e traz clientes até você.</p>
 <p><sub><b>Entregamos:</b> design e desenvolvimento do site.</sub></p>
 <p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio."><b>Pedir um site no WhatsApp</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20uma%20landing%20page."><img src="https://prospectwork.com.br/services/landing.webp" alt="Celulares com landing pages abertas" width="100%"></a>
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20uma%20landing%20page."><img src="assets/servicos/landing.jpg" alt="Celulares com landing pages abertas" width="100%"></a>
 <h3>Landing pages</h3>
 <p>Uma página com um único objetivo: levar o visitante a chamar, agendar ou comprar.</p>
 <p><sub><b>Entregamos:</b> design e desenvolvimento da landing page.</sub></p>
@@ -45,14 +45,14 @@ Do site aos anúncios, o método é o mesmo: entender o negócio antes de desenh
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20sistema%20sob%20medida."><img src="https://prospectwork.com.br/services/systems.webp" alt="Telas com código de um sistema" width="100%"></a>
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20sistema%20sob%20medida."><img src="assets/servicos/systems.jpg" alt="Telas com código de um sistema" width="100%"></a>
 <h3>Sistemas</h3>
 <p>Plataformas, painéis e ferramentas feitos para o jeito que a sua empresa trabalha.</p>
 <p><sub><b>Entregamos:</b> plataformas, painéis e ferramentas sob medida.</sub></p>
 <p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20sistema%20sob%20medida."><b>Pedir um sistema no WhatsApp</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20criar%20a%20identidade%20visual%20da%20minha%20empresa."><img src="https://prospectwork.com.br/services/identity.webp" alt="Esboços de logotipo no papel" width="100%"></a>
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20criar%20a%20identidade%20visual%20da%20minha%20empresa."><img src="assets/servicos/identity.jpg" alt="Esboços de logotipo no papel" width="100%"></a>
 <h3>Identidade visual</h3>
 <p>A cara da sua empresa, igual no site, no Instagram, no TikTok e onde mais a marca aparecer.</p>
 <p><sub><b>Entregamos:</b> identidade da empresa, do site e das redes sociais.</sub></p>
@@ -61,14 +61,14 @@ Do site aos anúncios, o método é o mesmo: entender o negócio antes de desenh
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20ajuda%20com%20o%20marketing%20nas%20redes."><img src="https://prospectwork.com.br/services/marketing.webp" alt="Celular gravando conteúdo para redes sociais" width="100%"></a>
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20ajuda%20com%20o%20marketing%20nas%20redes."><img src="assets/servicos/marketing.jpg" alt="Celular gravando conteúdo para redes sociais" width="100%"></a>
 <h3>Marketing</h3>
 <p>Sua empresa presente no Instagram, no TikTok e nos canais onde o seu cliente está.</p>
 <p><sub><b>Entregamos:</b> marketing no Instagram, no TikTok e em outros canais.</sub></p>
 <p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20ajuda%20com%20o%20marketing%20nas%20redes."><b>Pedir ajuda com marketing no WhatsApp</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20rodar%20an%C3%BAncios%20para%20a%20minha%20empresa."><img src="https://prospectwork.com.br/services/ads.webp" alt="Rua cheia de painéis de anúncio à noite" width="100%"></a>
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20rodar%20an%C3%BAncios%20para%20a%20minha%20empresa."><img src="assets/servicos/ads.jpg" alt="Rua cheia de painéis de anúncio à noite" width="100%"></a>
 <h3>Anúncios</h3>
 <p>Sua empresa aparecendo para quem ainda não te conhece, com a mesma identidade do site e das redes.</p>
 <p><sub><b>Entregamos:</b> anúncios e promoção da marca.</sub></p>
@@ -77,7 +77,7 @@ Do site aos anúncios, o método é o mesmo: entender o negócio antes de desenh
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Tenho%20um%20problema%20que%20talvez%20a%20tecnologia%20resolva."><img src="https://prospectwork.com.br/services/solutions.webp" alt="Notebook, tablet e celular com a mesma solução aberta" width="100%"></a>
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Tenho%20um%20problema%20que%20talvez%20a%20tecnologia%20resolva."><img src="assets/servicos/solutions.jpg" alt="Notebook, tablet e celular com a mesma solução aberta" width="100%"></a>
 <h3>Soluções digitais</h3>
 <p>Tem um processo que dá trabalho demais ou uma ideia que ainda não existe? A gente pensa a tecnologia certa.</p>
 <p><sub><b>Entregamos:</b> a solução digital pensada para o seu problema.</sub></p>
