@@ -20,103 +20,78 @@
   <a href="#mariana-beauty"><b>Trabalho em destaque</b></a>
 </p>
 
-<br>
+<img src="assets/faixas.svg" alt="Sites, landing pages, sistemas, identidade visual, marketing, anúncios e soluções digitais" width="100%">
 
 ## O que a gente faz
 
-Do site aos anúncios, o método é o mesmo: entender o negócio antes de desenhar a primeira tela. Toque em um serviço para ver o que entregamos e pedir o seu.
+Do site aos anúncios, o método é o mesmo: entender o negócio antes de desenhar a primeira tela. Toque em um card para pedir o seu pelo WhatsApp, com a mensagem já escrita.
 
-<details>
-<summary><b>Sites</b>: presença digital que passa credibilidade e gera oportunidades</summary>
-<br>
-
-Pensamos o site para comunicar o valor do seu negócio e trazer clientes até você.
-
-**O que entregamos:** design do site e desenvolvimento do site.
-
-[Quero um site para o meu negócio](https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio.)
-<br><br>
-</details>
-
-<details>
-<summary><b>Landing pages</b>: uma página com um único objetivo</summary>
-<br>
-
-Experiências focadas, desenhadas para levar o visitante a uma ação: chamar no WhatsApp, agendar, comprar, se inscrever.
-
-**O que entregamos:** design da landing page e desenvolvimento da landing page.
-
-[Quero uma landing page](https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20uma%20landing%20page.)
-<br><br>
-</details>
-
-<details>
-<summary><b>Sistemas</b>: ferramentas feitas para o jeito que a sua empresa trabalha</summary>
-<br>
-
-Plataformas, painéis e ferramentas sob medida, construídos em torno das necessidades do negócio.
-
-**O que entregamos:** plataformas, painéis e ferramentas sob medida.
-
-[Quero um sistema sob medida](https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20sistema%20sob%20medida.)
-<br><br>
-</details>
-
-<details>
-<summary><b>Identidade visual</b>: a cara da sua empresa, igual em todo lugar</summary>
-<br>
-
-Criamos a identidade da empresa inteira e aplicamos no site, no Instagram, no TikTok e onde mais a marca aparecer.
-
-**O que entregamos:** identidade da empresa, identidade do site e identidade para redes sociais.
-
-[Quero criar a identidade da minha empresa](https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20criar%20a%20identidade%20visual%20da%20minha%20empresa.)
-<br><br>
-</details>
-
-<details>
-<summary><b>Marketing</b>: Instagram, TikTok e os canais onde o seu cliente está</summary>
-<br>
-
-Cuidamos da presença do seu negócio nas redes, com a mesma identidade em todos os canais.
-
-**O que entregamos:** marketing no Instagram, no TikTok e em outros canais.
-
-[Quero ajuda com o marketing](https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20ajuda%20com%20o%20marketing%20nas%20redes.)
-<br><br>
-</details>
-
-<details>
-<summary><b>Anúncios</b>: sua empresa aparecendo para quem ainda não te conhece</summary>
-<br>
-
-Rodamos anúncios para promover a sua empresa, com a mesma identidade visual do site e das redes.
-
-**O que entregamos:** anúncios e promoção da marca.
-
-[Quero rodar anúncios](https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20rodar%20an%C3%BAncios%20para%20a%20minha%20empresa.)
-<br><br>
-</details>
-
-<details>
-<summary><b>Soluções digitais</b>: tecnologia para resolver um problema real</summary>
-<br>
-
-Tem um processo que dá trabalho demais ou uma ideia que ainda não existe? A gente pensa a tecnologia certa para resolver.
-
-[Tenho um problema para resolver](https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Tenho%20um%20problema%20que%20talvez%20a%20tecnologia%20resolva.)
-<br><br>
-</details>
-
-<details>
-<summary><b>Ainda não sei o que preciso</b>: começamos juntos do zero</summary>
-<br>
-
-Quer abrir um negócio e não sabe por onde começar? A gente ajuda desde o começo, na criação e na identidade visual. Conte a sua ideia.
-
-[Quero começar do zero](https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20abrir%20um%20neg%C3%B3cio%20e%20n%C3%A3o%20sei%20por%20onde%20come%C3%A7ar.)
-<br><br>
-</details>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio."><img src="https://prospectwork.com.br/services/sites.webp" alt="Notebook com um site aberto" width="100%"></a>
+<h3>Sites</h3>
+<p>Presença digital que passa credibilidade e traz clientes até você.</p>
+<p><sub><b>Entregamos:</b> design e desenvolvimento do site.</sub></p>
+<p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio."><b>Pedir um site no WhatsApp</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20uma%20landing%20page."><img src="https://prospectwork.com.br/services/landing.webp" alt="Celulares com landing pages abertas" width="100%"></a>
+<h3>Landing pages</h3>
+<p>Uma página com um único objetivo: levar o visitante a chamar, agendar ou comprar.</p>
+<p><sub><b>Entregamos:</b> design e desenvolvimento da landing page.</sub></p>
+<p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20uma%20landing%20page."><b>Pedir uma landing page no WhatsApp</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20sistema%20sob%20medida."><img src="https://prospectwork.com.br/services/systems.webp" alt="Telas com código de um sistema" width="100%"></a>
+<h3>Sistemas</h3>
+<p>Plataformas, painéis e ferramentas feitos para o jeito que a sua empresa trabalha.</p>
+<p><sub><b>Entregamos:</b> plataformas, painéis e ferramentas sob medida.</sub></p>
+<p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20um%20sistema%20sob%20medida."><b>Pedir um sistema no WhatsApp</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20criar%20a%20identidade%20visual%20da%20minha%20empresa."><img src="https://prospectwork.com.br/services/identity.webp" alt="Esboços de logotipo no papel" width="100%"></a>
+<h3>Identidade visual</h3>
+<p>A cara da sua empresa, igual no site, no Instagram, no TikTok e onde mais a marca aparecer.</p>
+<p><sub><b>Entregamos:</b> identidade da empresa, do site e das redes sociais.</sub></p>
+<p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20criar%20a%20identidade%20visual%20da%20minha%20empresa."><b>Pedir uma identidade no WhatsApp</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20ajuda%20com%20o%20marketing%20nas%20redes."><img src="https://prospectwork.com.br/services/marketing.webp" alt="Celular gravando conteúdo para redes sociais" width="100%"></a>
+<h3>Marketing</h3>
+<p>Sua empresa presente no Instagram, no TikTok e nos canais onde o seu cliente está.</p>
+<p><sub><b>Entregamos:</b> marketing no Instagram, no TikTok e em outros canais.</sub></p>
+<p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20ajuda%20com%20o%20marketing%20nas%20redes."><b>Pedir ajuda com marketing no WhatsApp</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20rodar%20an%C3%BAncios%20para%20a%20minha%20empresa."><img src="https://prospectwork.com.br/services/ads.webp" alt="Rua cheia de painéis de anúncio à noite" width="100%"></a>
+<h3>Anúncios</h3>
+<p>Sua empresa aparecendo para quem ainda não te conhece, com a mesma identidade do site e das redes.</p>
+<p><sub><b>Entregamos:</b> anúncios e promoção da marca.</sub></p>
+<p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20rodar%20an%C3%BAncios%20para%20a%20minha%20empresa."><b>Pedir anúncios no WhatsApp</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Tenho%20um%20problema%20que%20talvez%20a%20tecnologia%20resolva."><img src="https://prospectwork.com.br/services/solutions.webp" alt="Notebook, tablet e celular com a mesma solução aberta" width="100%"></a>
+<h3>Soluções digitais</h3>
+<p>Tem um processo que dá trabalho demais ou uma ideia que ainda não existe? A gente pensa a tecnologia certa.</p>
+<p><sub><b>Entregamos:</b> a solução digital pensada para o seu problema.</sub></p>
+<p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Tenho%20um%20problema%20que%20talvez%20a%20tecnologia%20resolva."><b>Contar o meu problema no WhatsApp</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20abrir%20um%20neg%C3%B3cio%20e%20n%C3%A3o%20sei%20por%20onde%20come%C3%A7ar."><img src="assets/comecar.svg" alt="A estrela da Prospect Work cercada por rastros de luz" width="100%"></a>
+<h3>Ainda não sei o que preciso</h3>
+<p>Quer abrir um negócio e não sabe por onde começar? A gente ajuda desde a criação e a identidade visual.</p>
+<p><sub><b>Entregamos:</b> o caminho, do zero até a empresa no ar.</sub></p>
+<p><a href="https://wa.me/5561992984228?text=Ol%C3%A1%2C%20Prospect%20Work!%20Quero%20abrir%20um%20neg%C3%B3cio%20e%20n%C3%A3o%20sei%20por%20onde%20come%C3%A7ar."><b>Começar do zero no WhatsApp</b></a></p>
+</td>
+</tr>
+</table>
 
 <br>
 
